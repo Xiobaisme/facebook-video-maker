@@ -1,0 +1,7 @@
+# Python dependencies for the video pipeline.
+# Tested with opencv-python 5.1.0, numpy 2.5.5, Pillow 10.2.0, ffmpeg 8.1.2.
+# FaceDetectorYN (YuNet) needs OpenCV >= 4.5.4; OpenCV 5.x dropped the
+# legacy Haar CascadeClassifier from the Python bindings (YuNet is used instead).
+opencv-python>=4.8
+numpy
+Pillow
