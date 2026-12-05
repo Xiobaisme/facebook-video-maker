@@ -131,3 +131,7 @@ other people's videos without authorization.
 ## Contributors
 
 - Claude Code (Anthropic)
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](LICENSE).
