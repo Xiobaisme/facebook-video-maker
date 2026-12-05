@@ -1,0 +1,47 @@
+# Secrets & credentials — never commit
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies & build outputs
+node_modules/
+__pycache__/
+dist/
+build/
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Video / render outputs (temporary)
+*.mp4
+*.mkv
+*.mov
+*.webm
+output/
+renders/
+tmp/
+.clean-*.mp4
+.reframed-*.mp4
+.mask-*.mp4
+.vert-*.mp4
+*.wm.mp4
+
+# Subtitles (inputs/outputs of a render, per-project)
+*.srt
+*.ass
+
+# Personal watermark logo — supply your own, see README
+assets/watermark.png
+
+# Large EAST text-detection model (96 MB) — download separately, see README
+models/frozen_east_text_detection.pb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# .env.example is a template and IS committed
+!.env.example
